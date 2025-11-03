@@ -1,0 +1,192 @@
+[
+  {
+    "quizSlug": "web-development-basics",
+    "questionText": "What does HTML stand for?",
+    "questionType": "multiple-choice",
+    "options": [
+      {"id": "a", "text": "Hyper Text Markup Language", "isCorrect": true},
+      {"id": "b", "text": "High Tech Modern Language", "isCorrect": false},
+      {"id": "c", "text": "Home Tool Markup Language", "isCorrect": false},
+      {"id": "d", "text": "Hyperlinks and Text Markup Language", "isCorrect": false}
+    ],
+    "correctAnswer": "a",
+    "explanation": "HTML stands for Hyper Text Markup Language. It is the standard markup language for creating web pages.",
+    "difficulty": "Easy",
+    "points": 1,
+    "tags": ["HTML", "Basics"],
+    "orderIndex": 1,
+    "createdAt": {"$date": "2024-01-10T09:30:00.000Z"},
+    "updatedAt": {"$date": "2024-01-10T09:30:00.000Z"}
+  },
+  {
+    "quizSlug": "web-development-basics",
+    "questionText": "Which CSS property is used to change the text color?",
+    "questionType": "multiple-choice",
+    "options": [
+      {"id": "a", "text": "text-color", "isCorrect": false},
+      {"id": "b", "text": "color", "isCorrect": true},
+      {"id": "c", "text": "font-color", "isCorrect": false},
+      {"id": "d", "text": "text-style", "isCorrect": false}
+    ],
+    "correctAnswer": "b",
+    "explanation": "The 'color' property in CSS is used to change the text color of an element.",
+    "difficulty": "Easy",
+    "points": 1,
+    "tags": ["CSS", "Basics"],
+    "orderIndex": 2,
+    "createdAt": {"$date": "2024-01-10T09:35:00.000Z"},
+    "updatedAt": {"$date": "2024-01-10T09:35:00.000Z"}
+  },
+  {
+    "quizSlug": "web-development-basics",
+    "questionText": "Which of the following is NOT a JavaScript data type?",
+    "questionType": "multiple-choice",
+    "options": [
+      {"id": "a", "text": "String", "isCorrect": false},
+      {"id": "b", "text": "Boolean", "isCorrect": false},
+      {"id": "c", "text": "Float", "isCorrect": true},
+      {"id": "d", "text": "Undefined", "isCorrect": false}
+    ],
+    "correctAnswer": "c",
+    "explanation": "JavaScript uses 'Number' for both integers and floating-point numbers. 'Float' is not a separate data type in JavaScript.",
+    "difficulty": "Easy",
+    "points": 1,
+    "tags": ["JavaScript", "Data Types"],
+    "orderIndex": 3,
+    "createdAt": {"$date": "2024-01-10T09:40:00.000Z"},
+    "updatedAt": {"$date": "2024-01-10T09:40:00.000Z"}
+  },
+  {
+    "quizSlug": "web-development-basics",
+    "questionText": "What is the correct HTML element for the largest heading?",
+    "questionType": "multiple-choice",
+    "options": [
+      {"id": "a", "text": "<heading>", "isCorrect": false},
+      {"id": "b", "text": "<h6>", "isCorrect": false},
+      {"id": "c", "text": "<h1>", "isCorrect": true},
+      {"id": "d", "text": "<head>", "isCorrect": false}
+    ],
+    "correctAnswer": "c",
+    "explanation": "The <h1> tag defines the largest heading in HTML. Headings range from <h1> (largest) to <h6> (smallest).",
+    "difficulty": "Easy",
+    "points": 1,
+    "tags": ["HTML", "Basics"],
+    "orderIndex": 4,
+    "createdAt": {"$date": "2024-01-10T09:45:00.000Z"},
+    "updatedAt": {"$date": "2024-01-10T09:45:00.000Z"}
+  },
+  {
+    "quizSlug": "web-development-basics",
+    "questionText": "How do you create a function in JavaScript?",
+    "questionType": "multiple-choice",
+    "options": [
+      {"id": "a", "text": "function myFunction()", "isCorrect": true},
+      {"id": "b", "text": "function:myFunction()", "isCorrect": false},
+      {"id": "c", "text": "function = myFunction()", "isCorrect": false},
+      {"id": "d", "text": "def myFunction()", "isCorrect": false}
+    ],
+    "correctAnswer": "a",
+    "explanation": "In JavaScript, you create a function using the 'function' keyword followed by the function name and parentheses.",
+    "difficulty": "Easy",
+    "points": 1,
+    "tags": ["JavaScript", "Functions"],
+    "orderIndex": 5,
+    "createdAt": {"$date": "2024-01-10T09:50:00.000Z"},
+    "updatedAt": {"$date": "2024-01-10T09:50:00.000Z"}
+  },
+  {
+    "quizSlug": "ai-machine-learning",
+    "questionText": "What does AI stand for?",
+    "questionType": "multiple-choice",
+    "options": [
+      {"id": "a", "text": "Artificial Intelligence", "isCorrect": true},
+      {"id": "b", "text": "Advanced Information", "isCorrect": false},
+      {"id": "c", "text": "Automated Integration", "isCorrect": false},
+      {"id": "d", "text": "Algorithmic Implementation", "isCorrect": false}
+    ],
+    "correctAnswer": "a",
+    "explanation": "AI stands for Artificial Intelligence, which is the simulation of human intelligence by machines.",
+    "difficulty": "Easy",
+    "points": 1,
+    "tags": ["AI", "Basics"],
+    "orderIndex": 1,
+    "createdAt": {"$date": "2024-01-12T10:30:00.000Z"},
+    "updatedAt": {"$date": "2024-01-12T10:30:00.000Z"}
+  },
+  {
+    "quizSlug": "ai-machine-learning",
+    "questionText": "Which of the following is a supervised learning algorithm?",
+    "questionType": "multiple-choice",
+    "options": [
+      {"id": "a", "text": "K-Means Clustering", "isCorrect": false},
+      {"id": "b", "text": "Linear Regression", "isCorrect": true},
+      {"id": "c", "text": "DBSCAN", "isCorrect": false},
+      {"id": "d", "text": "Apriori Algorithm", "isCorrect": false}
+    ],
+    "correctAnswer": "b",
+    "explanation": "Linear Regression is a supervised learning algorithm used to predict continuous values based on labeled training data.",
+    "difficulty": "Medium",
+    "points": 2,
+    "tags": ["ML", "Supervised Learning"],
+    "orderIndex": 2,
+    "createdAt": {"$date": "2024-01-12T10:35:00.000Z"},
+    "updatedAt": {"$date": "2024-01-12T10:35:00.000Z"}
+  },
+  {
+    "quizSlug": "data-structures",
+    "questionText": "What is the time complexity of accessing an element in an array by index?",
+    "questionType": "multiple-choice",
+    "options": [
+      {"id": "a", "text": "O(n)", "isCorrect": false},
+      {"id": "b", "text": "O(log n)", "isCorrect": false},
+      {"id": "c", "text": "O(1)", "isCorrect": true},
+      {"id": "d", "text": "O(n²)", "isCorrect": false}
+    ],
+    "correctAnswer": "c",
+    "explanation": "Array access by index is O(1) constant time because elements are stored contiguously in memory.",
+    "difficulty": "Easy",
+    "points": 1,
+    "tags": ["Data Structures", "Arrays", "Time Complexity"],
+    "orderIndex": 1,
+    "createdAt": {"$date": "2024-01-13T11:30:00.000Z"},
+    "updatedAt": {"$date": "2024-01-13T11:30:00.000Z"}
+  },
+  {
+    "quizSlug": "data-structures",
+    "questionText": "Which data structure uses LIFO (Last In First Out) principle?",
+    "questionType": "multiple-choice",
+    "options": [
+      {"id": "a", "text": "Queue", "isCorrect": false},
+      {"id": "b", "text": "Stack", "isCorrect": true},
+      {"id": "c", "text": "Array", "isCorrect": false},
+      {"id": "d", "text": "Linked List", "isCorrect": false}
+    ],
+    "correctAnswer": "b",
+    "explanation": "A Stack follows the LIFO principle where the last element added is the first one to be removed.",
+    "difficulty": "Easy",
+    "points": 1,
+    "tags": ["Data Structures", "Stack"],
+    "orderIndex": 2,
+    "createdAt": {"$date": "2024-01-13T11:35:00.000Z"},
+    "updatedAt": {"$date": "2024-01-13T11:35:00.000Z"}
+  },
+  {
+    "quizSlug": "database-management-systems",
+    "questionText": "What does SQL stand for?",
+    "questionType": "multiple-choice",
+    "options": [
+      {"id": "a", "text": "Structured Query Language", "isCorrect": true},
+      {"id": "b", "text": "Simple Question Language", "isCorrect": false},
+      {"id": "c", "text": "Standard Query Logic", "isCorrect": false},
+      {"id": "d", "text": "System Query List", "isCorrect": false}
+    ],
+    "correctAnswer": "a",
+    "explanation": "SQL stands for Structured Query Language, used for managing and querying relational databases.",
+    "difficulty": "Easy",
+    "points": 1,
+    "tags": ["SQL", "Database", "Basics"],
+    "orderIndex": 1,
+    "createdAt": {"$date": "2024-01-14T12:30:00.000Z"},
+    "updatedAt": {"$date": "2024-01-14T12:30:00.000Z"}
+  }
+]

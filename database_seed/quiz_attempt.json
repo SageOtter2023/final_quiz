@@ -1,0 +1,120 @@
+[
+  {
+    "userEmail": "john@example.com",
+    "quizSlug": "web-development-basics",
+    "quizTitle": "Web Development Basics",
+    "startedAt": {"$date": "2024-01-20T14:00:00.000Z"},
+    "completedAt": {"$date": "2024-01-20T14:15:00.000Z"},
+    "status": "completed",
+    "score": 8,
+    "totalQuestions": 10,
+    "accuracy": 80,
+    "timeTaken": 15,
+    "answers": [
+      {"questionIndex": 1, "selectedAnswer": "a", "isCorrect": true, "timeSpent": 30},
+      {"questionIndex": 2, "selectedAnswer": "b", "isCorrect": true, "timeSpent": 25},
+      {"questionIndex": 3, "selectedAnswer": "c", "isCorrect": true, "timeSpent": 40},
+      {"questionIndex": 4, "selectedAnswer": "c", "isCorrect": true, "timeSpent": 20},
+      {"questionIndex": 5, "selectedAnswer": "a", "isCorrect": true, "timeSpent": 35}
+    ],
+    "isPassed": true,
+    "certificateIssued": false,
+    "metadata": {
+      "browser": "Chrome",
+      "device": "Desktop",
+      "ipAddress": "192.168.1.1"
+    }
+  },
+  {
+    "userEmail": "jane@example.com",
+    "quizSlug": "ai-machine-learning",
+    "quizTitle": "AI & Machine Learning",
+    "startedAt": {"$date": "2024-01-19T10:00:00.000Z"},
+    "completedAt": {"$date": "2024-01-19T10:28:00.000Z"},
+    "status": "completed",
+    "score": 18,
+    "totalQuestions": 20,
+    "accuracy": 90,
+    "timeTaken": 28,
+    "answers": [
+      {"questionIndex": 1, "selectedAnswer": "a", "isCorrect": true, "timeSpent": 45},
+      {"questionIndex": 2, "selectedAnswer": "b", "isCorrect": true, "timeSpent": 60},
+      {"questionIndex": 3, "selectedAnswer": "c", "isCorrect": false, "timeSpent": 55}
+    ],
+    "isPassed": true,
+    "certificateIssued": true,
+    "metadata": {
+      "browser": "Firefox",
+      "device": "Desktop",
+      "ipAddress": "192.168.1.2"
+    }
+  },
+  {
+    "userEmail": "demo@example.com",
+    "quizSlug": "data-structures",
+    "quizTitle": "Data Structures",
+    "startedAt": {"$date": "2024-01-18T15:00:00.000Z"},
+    "completedAt": {"$date": "2024-01-18T15:22:00.000Z"},
+    "status": "completed",
+    "score": 13,
+    "totalQuestions": 15,
+    "accuracy": 87,
+    "timeTaken": 22,
+    "answers": [
+      {"questionIndex": 1, "selectedAnswer": "c", "isCorrect": true, "timeSpent": 40},
+      {"questionIndex": 2, "selectedAnswer": "b", "isCorrect": true, "timeSpent": 35}
+    ],
+    "isPassed": true,
+    "certificateIssued": false,
+    "metadata": {
+      "browser": "Safari",
+      "device": "Mobile",
+      "ipAddress": "192.168.1.3"
+    }
+  },
+  {
+    "userEmail": "sarah@example.com",
+    "quizSlug": "web-development-basics",
+    "quizTitle": "Web Development Basics",
+    "startedAt": {"$date": "2024-01-17T16:00:00.000Z"},
+    "completedAt": {"$date": "2024-01-17T16:12:00.000Z"},
+    "status": "completed",
+    "score": 7,
+    "totalQuestions": 10,
+    "accuracy": 70,
+    "timeTaken": 12,
+    "answers": [
+      {"questionIndex": 1, "selectedAnswer": "a", "isCorrect": true, "timeSpent": 28},
+      {"questionIndex": 2, "selectedAnswer": "a", "isCorrect": false, "timeSpent": 22}
+    ],
+    "isPassed": true,
+    "certificateIssued": false,
+    "metadata": {
+      "browser": "Chrome",
+      "device": "Tablet",
+      "ipAddress": "192.168.1.4"
+    }
+  },
+  {
+    "userEmail": "mike@example.com",
+    "quizSlug": "advanced-javascript",
+    "quizTitle": "Advanced JavaScript",
+    "startedAt": {"$date": "2024-01-16T11:00:00.000Z"},
+    "completedAt": {"$date": "2024-01-16T11:25:00.000Z"},
+    "status": "completed",
+    "score": 17,
+    "totalQuestions": 18,
+    "accuracy": 94,
+    "timeTaken": 25,
+    "answers": [
+      {"questionIndex": 1, "selectedAnswer": "a", "isCorrect": true, "timeSpent": 50}
+    ],
+    "isPassed": true,
+    "certificateIssued": true,
+    "metadata": {
+      "browser": "Edge",
+      "device": "Desktop",
+      "ipAddress": "192.168.1.5"
+    }
+  }
+]

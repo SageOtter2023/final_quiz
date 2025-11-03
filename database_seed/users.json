@@ -1,0 +1,146 @@
+[
+  {
+    "name": "John Doe",
+    "email": "john@example.com",
+    "password": "$2b$10$XjKqP7h8eZQxYvW9kLmN4OqP5ZxYvW9kLmN4OqP5ZxYvW9kLmN4Oq",
+    "avatar": "👨‍💻",
+    "bio": "Web development enthusiast learning full-stack",
+    "role": "student",
+    "isActive": true,
+    "createdAt": {"$date": "2024-01-15T10:30:00.000Z"},
+    "updatedAt": {"$date": "2024-01-20T14:22:00.000Z"},
+    "lastLogin": {"$date": "2024-01-20T14:22:00.000Z"},
+    "stats": {
+      "totalAttempts": 5,
+      "avgScore": 78,
+      "bestScore": 92,
+      "topicsPracticed": 3,
+      "totalTimeSpent": 125
+    },
+    "preferences": {
+      "theme": "dark",
+      "notifications": true,
+      "emailUpdates": false
+    }
+  },
+  {
+    "name": "Jane Smith",
+    "email": "jane@example.com",
+    "password": "$2b$10$YkLrQ8i9fAqRzYwX0lNoP5rQ6AyZwX0lNoP5rQ6AyZwX0lNoP5rQ6",
+    "avatar": "👩‍💻",
+    "bio": "Data science student passionate about ML",
+    "role": "student",
+    "isActive": true,
+    "createdAt": {"$date": "2024-01-16T11:20:00.000Z"},
+    "updatedAt": {"$date": "2024-01-19T16:45:00.000Z"},
+    "lastLogin": {"$date": "2024-01-19T16:45:00.000Z"},
+    "stats": {
+      "totalAttempts": 8,
+      "avgScore": 85,
+      "bestScore": 95,
+      "topicsPracticed": 4,
+      "totalTimeSpent": 210
+    },
+    "preferences": {
+      "theme": "light",
+      "notifications": true,
+      "emailUpdates": true
+    }
+  },
+  {
+    "name": "Demo User",
+    "email": "demo@example.com",
+    "password": "$2b$10$Demo1234HashExample",
+    "avatar": "🎯",
+    "bio": "Demo account for testing",
+    "role": "student",
+    "isActive": true,
+    "createdAt": {"$date": "2024-01-10T09:00:00.000Z"},
+    "updatedAt": {"$date": "2024-01-20T12:00:00.000Z"},
+    "lastLogin": {"$date": "2024-01-20T12:00:00.000Z"},
+    "stats": {
+      "totalAttempts": 12,
+      "avgScore": 82,
+      "bestScore": 90,
+      "topicsPracticed": 5,
+      "totalTimeSpent": 300
+    },
+    "preferences": {
+      "theme": "dark",
+      "notifications": true,
+      "emailUpdates": false
+    }
+  },
+  {
+    "name": "Sarah Johnson",
+    "email": "sarah@example.com",
+    "password": "$2b$10$ZmMsR9j0gBrSaZxY1mOpQ6sR7BzAxY1mOpQ6sR7BzAxY1mOpQ6sR7",
+    "avatar": "👩‍🎓",
+    "bio": "Computer Science graduate",
+    "role": "student",
+    "isActive": true,
+    "createdAt": {"$date": "2024-01-17T14:10:00.000Z"},
+    "updatedAt": {"$date": "2024-01-20T10:30:00.000Z"},
+    "lastLogin": {"$date": "2024-01-20T10:30:00.000Z"},
+    "stats": {
+      "totalAttempts": 3,
+      "avgScore": 72,
+      "bestScore": 88,
+      "topicsPracticed": 2,
+      "totalTimeSpent": 75
+    },
+    "preferences": {
+      "theme": "light",
+      "notifications": false,
+      "emailUpdates": true
+    }
+  },
+  {
+    "name": "Mike Chen",
+    "email": "mike@example.com",
+    "password": "$2b$10$AnNtS0k1hCsSbAyZ2nPqR7tS8CaByZ2nPqR7tS8CaByZ2nPqR7tS8",
+    "avatar": "👨‍🔬",
+    "bio": "AI researcher and quiz enthusiast",
+    "role": "student",
+    "isActive": true,
+    "createdAt": {"$date": "2024-01-18T09:30:00.000Z"},
+    "updatedAt": {"$date": "2024-01-20T15:20:00.000Z"},
+    "lastLogin": {"$date": "2024-01-20T15:20:00.000Z"},
+    "stats": {
+      "totalAttempts": 15,
+      "avgScore": 91,
+      "bestScore": 98,
+      "topicsPracticed": 6,
+      "totalTimeSpent": 420
+    },
+    "preferences": {
+      "theme": "dark",
+      "notifications": true,
+      "emailUpdates": true
+    }
+  },
+  {
+    "name": "Admin User",
+    "email": "admin@quizmaster.com",
+    "password": "$2b$10$AdminHashExample",
+    "avatar": "👑",
+    "bio": "QuizMaster Pro Administrator",
+    "role": "admin",
+    "isActive": true,
+    "createdAt": {"$date": "2024-01-01T00:00:00.000Z"},
+    "updatedAt": {"$date": "2024-01-20T16:00:00.000Z"},
+    "lastLogin": {"$date": "2024-01-20T16:00:00.000Z"},
+    "stats": {
+      "totalAttempts": 0,
+      "avgScore": 0,
+      "bestScore": 0,
+      "topicsPracticed": 0,
+      "totalTimeSpent": 0
+    },
+    "preferences": {
+      "theme": "dark",
+      "notifications": true,
+      "emailUpdates": true
+    }
+  }
+]

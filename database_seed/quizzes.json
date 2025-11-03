@@ -1,0 +1,134 @@
+[
+  {
+    "title": "Web Development Basics",
+    "slug": "web-development-basics",
+    "description": "Master HTML, CSS, and JavaScript fundamentals",
+    "category": "Web Development",
+    "difficulty": "Easy",
+    "icon": "🌐",
+    "isActive": true,
+    "totalQuestions": 10,
+    "timeLimit": 15,
+    "passingScore": 60,
+    "tags": ["HTML", "CSS", "JavaScript", "Frontend"],
+    "createdAt": {"$date": "2024-01-10T09:00:00.000Z"},
+    "updatedAt": {"$date": "2024-01-10T09:00:00.000Z"},
+    "attemptCount": 24,
+    "avgScore": 78,
+    "metadata": {
+      "estimatedDuration": 15,
+      "difficultyLevel": 1,
+      "prerequisiteQuizzes": []
+    }
+  },
+  {
+    "title": "AI & Machine Learning",
+    "slug": "ai-machine-learning",
+    "description": "Deep dive into AI concepts and algorithms",
+    "category": "Artificial Intelligence",
+    "difficulty": "Hard",
+    "icon": "🤖",
+    "isActive": true,
+    "totalQuestions": 20,
+    "timeLimit": 30,
+    "passingScore": 70,
+    "tags": ["AI", "ML", "Python", "Neural Networks"],
+    "createdAt": {"$date": "2024-01-12T10:00:00.000Z"},
+    "updatedAt": {"$date": "2024-01-12T10:00:00.000Z"},
+    "attemptCount": 15,
+    "avgScore": 72,
+    "metadata": {
+      "estimatedDuration": 30,
+      "difficultyLevel": 3,
+      "prerequisiteQuizzes": []
+    }
+  },
+  {
+    "title": "Data Structures",
+    "slug": "data-structures",
+    "description": "Arrays, trees, graphs, and more",
+    "category": "Computer Science",
+    "difficulty": "Medium",
+    "icon": "📊",
+    "isActive": true,
+    "totalQuestions": 15,
+    "timeLimit": 25,
+    "passingScore": 65,
+    "tags": ["Data Structures", "Algorithms", "Arrays", "Trees"],
+    "createdAt": {"$date": "2024-01-13T11:00:00.000Z"},
+    "updatedAt": {"$date": "2024-01-13T11:00:00.000Z"},
+    "attemptCount": 18,
+    "avgScore": 75,
+    "metadata": {
+      "estimatedDuration": 25,
+      "difficultyLevel": 2,
+      "prerequisiteQuizzes": []
+    }
+  },
+  {
+    "title": "Database Management Systems",
+    "slug": "database-management-systems",
+    "description": "SQL, NoSQL, and DBMS concepts",
+    "category": "Databases",
+    "difficulty": "Medium",
+    "icon": "💾",
+    "isActive": true,
+    "totalQuestions": 12,
+    "timeLimit": 20,
+    "passingScore": 65,
+    "tags": ["SQL", "NoSQL", "MongoDB", "Database Design"],
+    "createdAt": {"$date": "2024-01-14T12:00:00.000Z"},
+    "updatedAt": {"$date": "2024-01-14T12:00:00.000Z"},
+    "attemptCount": 12,
+    "avgScore": 80,
+    "metadata": {
+      "estimatedDuration": 20,
+      "difficultyLevel": 2,
+      "prerequisiteQuizzes": []
+    }
+  },
+  {
+    "title": "Advanced JavaScript",
+    "slug": "advanced-javascript",
+    "description": "Closures, async, and modern JS patterns",
+    "category": "Web Development",
+    "difficulty": "Hard",
+    "icon": "⚙️",
+    "isActive": true,
+    "totalQuestions": 18,
+    "timeLimit": 28,
+    "passingScore": 70,
+    "tags": ["JavaScript", "ES6+", "Async", "Closures"],
+    "createdAt": {"$date": "2024-01-15T13:00:00.000Z"},
+    "updatedAt": {"$date": "2024-01-15T13:00:00.000Z"},
+    "attemptCount": 9,
+    "avgScore": 68,
+    "metadata": {
+      "estimatedDuration": 28,
+      "difficultyLevel": 3,
+      "prerequisiteQuizzes": []
+    }
+  },
+  {
+    "title": "System Design",
+    "slug": "system-design",
+    "description": "Scalability, architecture, and best practices",
+    "category": "Software Engineering",
+    "difficulty": "Hard",
+    "icon": "🏗️",
+    "isActive": true,
+    "totalQuestions": 16,
+    "timeLimit": 32,
+    "passingScore": 70,
+    "tags": ["System Design", "Architecture", "Scalability", "Microservices"],
+    "createdAt": {"$date": "2024-01-16T14:00:00.000Z"},
+    "updatedAt": {"$date": "2024-01-16T14:00:00.000Z"},
+    "attemptCount": 6,
+    "avgScore": 71,
+    "metadata": {
+      "estimatedDuration": 32,
+      "difficultyLevel": 3,
+      "prerequisiteQuizzes": []
+    }
+  }
+]

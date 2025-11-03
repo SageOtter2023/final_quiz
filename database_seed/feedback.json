@@ -1,0 +1,98 @@
+[
+  {
+    "userEmail": "john@example.com",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "rating": 5,
+    "category": "feature",
+    "message": "It would be great to have a mobile app version! The web interface is amazing but having native apps would make it even better.",
+    "status": "pending",
+    "createdAt": {"$date": "2024-01-20T16:00:00.000Z"},
+    "respondedAt": null,
+    "response": null,
+    "metadata": {
+      "browser": "Chrome",
+      "device": "Desktop"
+    }
+  },
+  {
+    "userEmail": "jane@example.com",
+    "name": "Jane Smith",
+    "email": "jane@example.com",
+    "rating": 5,
+    "category": "suggestion",
+    "message": "Love the quiz platform! Could you add a study mode where we can review questions without time limits?",
+    "status": "reviewed",
+    "createdAt": {"$date": "2024-01-19T14:30:00.000Z"},
+    "respondedAt": {"$date": "2024-01-20T09:00:00.000Z"},
+    "response": "Thank you for the suggestion! We're working on adding a practice mode in the next update.",
+    "metadata": {
+      "browser": "Firefox",
+      "device": "Desktop"
+    }
+  },
+  {
+    "userEmail": "demo@example.com",
+    "name": "Demo User",
+    "email": "demo@example.com",
+    "rating": 4,
+    "category": "bug",
+    "message": "The timer sometimes doesn't pause when I switch tabs. Not a major issue but thought you should know.",
+    "status": "resolved",
+    "createdAt": {"$date": "2024-01-18T11:20:00.000Z"},
+    "respondedAt": {"$date": "2024-01-19T10:15:00.000Z"},
+    "response": "Thanks for reporting! This has been fixed in our latest deployment.",
+    "metadata": {
+      "browser": "Safari",
+      "device": "Mobile"
+    }
+  },
+  {
+    "userEmail": "sarah@example.com",
+    "name": "Sarah Johnson",
+    "email": "sarah@example.com",
+    "rating": 5,
+    "category": "other",
+    "message": "Excellent platform! The explanations after each question are really helpful for learning.",
+    "status": "pending",
+    "createdAt": {"$date": "2024-01-17T15:45:00.000Z"},
+    "respondedAt": null,
+    "response": null,
+    "metadata": {
+      "browser": "Chrome",
+      "device": "Tablet"
+    }
+  },
+  {
+    "userEmail": "mike@example.com",
+    "name": "Mike Chen",
+    "email": "mike@example.com",
+    "rating": 4,
+    "category": "feature",
+    "message": "Would love to see code execution environment for programming questions. That would be a game changer!",
+    "status": "pending",
+    "createdAt": {"$date": "2024-01-16T13:10:00.000Z"},
+    "respondedAt": null,
+    "response": null,
+    "metadata": {
+      "browser": "Edge",
+      "device": "Desktop"
+    }
+  },
+  {
+    "userEmail": "john@example.com",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "rating": 3,
+    "category": "suggestion",
+    "message": "The UI is good but could use more color themes. Maybe a light green or blue theme?",
+    "status": "reviewed",
+    "createdAt": {"$date": "2024-01-15T10:30:00.000Z"},
+    "respondedAt": {"$date": "2024-01-16T08:20:00.000Z"},
+    "response": "We're considering adding more theme options. Thanks for the feedback!",
+    "metadata": {
+      "browser": "Chrome",
+      "device": "Desktop"
+    }
+  }
+]
